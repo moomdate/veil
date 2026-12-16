@@ -7,7 +7,7 @@ toolchain go1.27.1
 require (
 	github.com/modelcontextprotocol/go-sdk v1.8.0
 	github.com/spf13/cobra v1.10.2
-	github.com/zalando/go-keyring v0.2.8
+	github.com/zalando/go-keyring v0.2.9
 	golang.org/x/crypto v0.57.0
 	golang.org/x/term v0.46.0
 )
